@@ -1,7 +1,8 @@
 import type { NextConfig } from "next";
+import { proxy } from './proxy';
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  
 };
 
 export default nextConfig;

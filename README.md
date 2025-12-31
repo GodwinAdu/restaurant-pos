@@ -1,36 +1,91 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Restaurant POS
+
+A comprehensive Point of Sale (POS) system designed for restaurants, featuring a modern interface for order management, kitchen display, and administrative analytics.
+
+## Features
+
+- **POS Interface**: Intuitive touch-friendly interface for waitstaff to take orders efficiently.
+- **Kitchen Display System (KDS)**: Real-time order updates for the kitchen staff to manage preparation workflow.
+- **Dashboard**: Admin dashboard for analytics, menu management, and staff oversight.
+- **Authentication**: Secure role-based access for different user types (Admin, Staff, Kitchen).
+- **Payment Integration**: Integrated with Paystack for seamless payment processing.
+
+## Tech Stack
+
+- **Framework**: [Next.js 16](https://nextjs.org/) (App Directory)
+- **Language**: [TypeScript](https://www.typescriptlang.org/)
+- **UI Library**: [React 19](https://react.dev/)
+- **Styling**: [Tailwind CSS 4](https://tailwindcss.com/)
+- **Components**: [Shadcn/UI](https://ui.shadcn.com/)
+- **Database**: [MongoDB](https://www.mongodb.com/) using [Mongoose](https://mongoosejs.com/)
+- **Icons**: [Lucide React](https://lucide.dev/)
+- **State Management**: [Zustand](https://docs.pmnd.rs/zustand)
+- **Forms**: [React Hook Form](https://react-hook-form.com/) + [Zod](https://zod.dev/)
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Ensure you have the following installed:
+- [Node.js](https://nodejs.org/) (version 20 or later recommended)
+- [MongoDB](https://www.mongodb.com/) (Local or Atlas)
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Installation
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1.  **Clone the repository:**
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+    ```bash
+    git clone <repository-url>
+    cd restaurant-pos
+    ```
+
+2.  **Install dependencies:**
+
+    ```bash
+    npm install
+    # or
+    yarn install
+    # or
+    pnpm install
+    # or
+    bun install
+    ```
+
+3.  **Environment Variables:**
+
+    Create a `.env` file in the root directory and add the following variables:
+
+    ```env
+    MONGODB_URL=mongodb://localhost:27017/RestaurantPro # Or your MongoDB Atlas URL
+    PAYSTACK_SECRET_KEY=your_paystack_secret_key
+    NEXT_PUBLIC_PAYSTACK_PUBLIC_KEY=your_paystack_public_key
+    ```
+
+4.  **Run the development server:**
+
+    ```bash
+    npm run dev
+    ```
+
+    Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+
+## Project Structure
+
+- `app/`: Contains the application source code (Pages, Layouts, API routes).
+    - `(auth)`: Authentication related pages.
+    - `dashboard`: Admin dashboard pages.
+    - `kitchen`: KDS interface.
+    - `pos`: Point of Sale interface.
+- `components/`: Reusable UI components.
+- `lib/`: Utility functions, database models, and hooks.
+    - `models`: Mongoose schemas.
+    - `actions`: Server actions.
+- `public/`: Static assets.
 
 ## Learn More
 
-To learn more about Next.js, take a look at the following resources:
+To learn more about the technologies used in this project:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- [Next.js Documentation](https://nextjs.org/docs)
+- [Tailwind CSS Documentation](https://tailwindcss.com/docs)
+- [Mongoose Documentation](https://mongoosejs.com/docs/)
